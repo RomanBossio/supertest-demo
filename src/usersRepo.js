@@ -1,0 +1,12 @@
+// src/usersRepo.js
+const users = [
+    { id: 1, name: 'Ada Lovelace', email: 'ada@example.com' },
+    { id: 2, name: 'Alan Turing', email: 'alan@example.com' }
+  ];
+  
+  function getById(id) {
+    return users.find(u => u.id === id) || null;
+  }
+  
+  module.exports = { getById };
+  
